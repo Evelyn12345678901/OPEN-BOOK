@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Open Book - Progetto Murales</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #f39c12; /* Arancione Gengar/Spiderman */
+            --secondary: #9b59b6; /* Viola Gengar/Kuromi */
+            --accent: #e74c3c; /* Rosso Deadpool/Cuore */
+            --dark: #121212;
+            --card-bg: #1e1e1e;
+            --text: #ffffff;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--dark);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1561059488-916d69792237?q=80&w=2000');
+            background-size: cover;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--primary);
+        }
+
+        h1 { font-family: 'Bangers', cursive; font-size: 4rem; color: var(--primary); margin: 0; letter-spacing: 3px; }
+        .subtitle { font-size: 1.2rem; font-weight: bold; margin-top: 10px; }
+
+        nav {
+            position: sticky; top: 0; background: #000; padding: 15px;
+            text-align: center; z-index: 1000; border-bottom: 1px solid #333;
+        }
+
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; font-size: 0.9rem; text-transform: uppercase; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+
+        .container { max-width: 1100px; margin: auto; padding: 40px 20px; }
+
+        section { margin-bottom: 80px; scroll-margin-top: 80px; }
+        h2 { font-family: 'Bangers', cursive; font-size: 2.5rem; border-bottom: 2px solid var(--secondary); display: inline-block; margin-bottom: 30px; }
+
+        .concept-box {
+            background: var(--card-bg); padding: 30px; border-radius: 15px;
+            border-left: 8px solid var(--primary); font-size: 1.1rem;
+        }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+
+        .card {
+            background: var(--card-bg); padding: 20px; border-radius: 12px;
+            transition: transform 0.3s ease; position: relative; overflow: hidden;
+        }
+
+        .card:hover { transform: translateY(-10px); background: #252525; }
+        .card h3 { margin-top: 0; color: var(--primary); font-family: 'Bangers', cursive; font-size: 1.6rem; }
+        .tag { font-size: 0.7rem; background: var(--secondary); padding: 3px 8px; border-radius: 5px; margin-bottom: 10px; display: inline-block; }
+
+        .glossary { background: #1a1a1a; padding: 25px; border-radius: 10px; border: 1px dashed var(--primary); }
+        .glossary dt { font-weight: bold; color: var(--primary); margin-top: 15px; font-size: 1.2rem; }
+        
+        .interview-section { background: #2c3e50; padding: 30px; border-radius: 15px; }
+        .interview-info { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 20px; }
+        .info-pill { background: rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 50px; font-size: 0.9rem; }
+
+        footer { text-align: center; padding: 50px; background: #000; font-size: 0.8rem; opacity: 0.7; }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2.5rem; }
+            nav a { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>THE OPEN BOOK</h1>
+    <p class="subtitle">Classe 2B - A.S. 2025/26 [cite: 1, 2, 3]</p>
+</header>
+
+<nav>
+    <a href="#progetto">Il Progetto</a>
+    <a href="#personaggi">Iconografia</a>
+    <a href="#tecniche">Tecniche</a>
+    <a href="#dietrolequinte">Dietro le Quinte</a>
+</nav>
+
+<div class="container">
+
+    <section id="progetto">
+        <h2>Il Concetto Centrale</h2>
+        <div class="concept-box">
+            <p>Il murales ha come concetto principale l'<strong>Open Book</strong>, simbolo universale di conoscenza e condivisione[cite: 5]. L'opera rappresenta l'importanza fondamentale di aprire la propria mente e di evolvere costantemente attraverso la cultura[cite: 6].</p>
+        </div>
+    </section>
+
+    <section id="personaggi">
+        <h2>Simboli e Personaggi</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Simbolo della Pace</h3>
+                <p>Nato negli anni ‘50 in Inghilterra per i movimenti antinucleari, è oggi un'icona mondiale di non violenza e solidarietà[cite: 8, 9].</p>
+            </div>
+            <div class="card">
+                <span class="tag">Anime</span>
+                <h3>Doraemon</h3>
+                <p>Il gatto robot del futuro che, nel murales, rappresenta gioia e fantasia grazie al suo sorriso e agli occhi a cuore[cite: 11, 14].</p>
+            </div>
+            <div class="card">
+                <span class="tag">Street Art</span>
+                <h3>Girl with Balloon</h3>
+                <p>L'iconica opera di Banksy che simboleggia la speranza e l'innocenza infantile[cite: 17, 18].</p>
+            </div>
+            <div class="card">
+                <h3>Cuore di Solidarietà</h3>
+                <p>Due mani che formano un cuore rosso, simbolo di empatia, amicizia e unione all'interno del contesto scolastico[cite: 27, 28].</p>
+            </div>
+            <div class="card">
+                <span class="tag">Gaming</span>
+                <h3>Fortnite & Pop Culture</h3>
+                <p>Personaggi come skin di Fortnite e supereroi Marvel (Spiderman, Deadpool) celebrano la giustizia e l'inclusione[cite: 32, 36, 71].</p>
+            </div>
+            <div class="card">
+                <span class="tag">Pokémon</span>
+                <h3>Gengar</h3>
+                <p>Rappresentato con il suo sorriso malizioso su sfondo dinamico arancione e giallo[cite: 40, 41].</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecniche">
+        <h2>Glossario Tecnico</h2>
+        <div class="glossary">
+            <dl>
+                <dt>Neururalismo</dt>
+                <dd>Corrente contemporanea che unisce murales moderni con tecniche miste per trattare temi sociali e comunità[cite: 46, 47, 50].</dd>
+                
+                <dt>Stencil Art</dt>
+                <dd>Tecnica che utilizza mascherine ritagliate per ottenere contorni netti e precisi spruzzando la vernice[cite: 51, 52, 56].</dd>
+                
+                <dt>Graffiti-Writing</dt>
+                <dd>Forma di scrittura urbana basata su lettering stilizzato e firme personali dette "tag"[cite: 57, 59, 60].</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section id="dietrolequinte">
+        <h2>L'Intervista al Prof. Miglionico</h2>
+        <div class="interview-section">
+            <div class="interview-info">
+                <div class="info-pill">👥 25 Studenti coinvolti [cite: 88]</div>
+                <div class="info-pill">⏳ 5-6 Settimane di lavoro [cite: 88]</div>
+                <div class="info-pill">🎨 Creato nel 2023-2024 [cite: 87]</div>
+            </div>
+            <p>Il progetto è nato per rendere la scuola un luogo <strong>"bello e degno di rispetto"</strong>[cite: 87]. Unisce teoria e pratica: l'esperienza concreta è fondamentale per un apprendimento efficace[cite: 90].</p>
+            <blockquote>
+                <em>"Il simbolo centrale è il libro, affiancato dai cartoni che rappresentano il superamento dei limiti della sola teoria." [cite: 91]</em>
+            </blockquote>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>Progetto realizzato dalla Classe 2B - A.S. 2025/26 [cite: 3]</p>
+    <p>Riferimenti: Banksy (Pest Control Office), Marvel, Sanrio, Pokémon. [cite: 19, 38, 40, 72]</p>
+</footer>
+
+</body>
+</html>
